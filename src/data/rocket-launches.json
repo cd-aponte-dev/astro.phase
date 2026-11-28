@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T14:50:08.290Z",
+  "fetchedAt": "2026-11-28T23:10:59.989Z",
   "launches": [
     {
       "id": "13270554-4bdb-42ae-916f-1bb54492204f",
@@ -16,7 +16,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-11-29T04:39:03Z",
+      "net": "2026-11-29T06:26:45Z",
       "dayPrecision": true
     },
     {
@@ -25,7 +25,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2026-11-29T15:47:00Z",
+      "net": "2026-11-29T15:47:23Z",
       "dayPrecision": true
     },
     {
