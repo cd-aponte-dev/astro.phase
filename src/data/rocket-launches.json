@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T14:50:08.564Z",
+  "fetchedAt": "2026-11-29T23:34:28.529Z",
   "launches": [
     {
       "id": "13270554-4bdb-42ae-916f-1bb54492204f",
@@ -12,7 +12,7 @@
     },
     {
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
+      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
@@ -25,7 +25,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-11-30T02:26:00Z",
+      "net": "2026-11-30T04:22:05Z",
       "dayPrecision": true
     },
     {
@@ -169,15 +169,6 @@
       "provider": "Rocket Lab",
       "providerType": "Commercial",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "net": "2026-12-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-      "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Cape Canaveral SFS, FL, USA",
       "net": "2026-12-31T00:00:00Z",
       "dayPrecision": false
     },
@@ -495,6 +486,15 @@
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "net": "2027-01-29T00:00:00Z",
       "dayPrecision": true
+    },
+    {
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "provider": "SpaceX",
+      "providerType": "Commercial",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "net": "2027-01-31T00:00:00Z",
+      "dayPrecision": false
     },
     {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",
