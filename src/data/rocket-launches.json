@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T08:18:59.616Z",
+  "fetchedAt": "2026-12-02T09:53:04.424Z",
   "launches": [
-    {
-      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-      "name": "Kinetica 1 | Tiangang Group 01",
-      "provider": "CAS Space",
-      "providerType": "Commercial",
-      "site": "Haiyang Oriental Spaceport",
-      "net": "2026-12-01T01:49:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
       "name": "Kuaizhou 11 | Unknown Payload",
@@ -20,21 +11,21 @@
       "dayPrecision": true
     },
     {
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "name": "Falcon 9 Block 5 | NROL-132",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-03T20:16:00Z",
-      "dayPrecision": true
-    },
-    {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "Falcon 9 Block 5 | CHORUS",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
       "net": "2026-12-04T12:55:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "name": "Falcon 9 Block 5 | NROL-132",
+      "provider": "SpaceX",
+      "providerType": "Commercial",
+      "site": "Vandenberg SFB, CA, USA",
+      "net": "2026-12-04T20:02:00Z",
       "dayPrecision": true
     },
     {
@@ -169,15 +160,6 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-      "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-      "provider": "Isar Aerospace",
-      "providerType": "Private",
-      "site": "Andøya Spaceport",
       "net": "2026-12-31T00:00:00Z",
       "dayPrecision": false
     },
@@ -628,6 +610,15 @@
       "provider": "Indian Space Research Organization",
       "providerType": "Government",
       "site": "Satish Dhawan Space Centre, India",
+      "net": "2027-03-31T00:00:00Z",
+      "dayPrecision": false
+    },
+    {
+      "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
+      "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+      "provider": "Isar Aerospace",
+      "providerType": "Private",
+      "site": "Andøya Spaceport",
       "net": "2027-03-31T00:00:00Z",
       "dayPrecision": false
     }
