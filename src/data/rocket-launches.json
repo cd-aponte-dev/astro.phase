@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T09:25:56.087Z",
+  "fetchedAt": "2026-12-04T20:09:40.568Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -16,7 +16,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-04T20:02:00Z",
+      "net": "2026-12-05T19:48:00Z",
       "dayPrecision": true
     },
     {
@@ -26,6 +26,15 @@
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
       "net": "2026-12-06T15:54:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "name": "Long March 4B | Unknown Payload",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "providerType": "Government",
+      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "net": "2026-12-09T23:25:00Z",
       "dayPrecision": true
     },
     {
