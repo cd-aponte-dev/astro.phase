@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T14:15:57.263Z",
+  "fetchedAt": "2026-12-04T09:25:56.087Z",
   "launches": [
-    {
-      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-      "name": "Soyuz 2.1b | 16 x Rassvet-3",
-      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-      "providerType": "Government",
-      "site": "Plesetsk Cosmodrome, Russian Federation",
-      "net": "2026-12-03T04:00:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "Falcon 9 Block 5 | CHORUS",
@@ -34,7 +25,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-06T15:44:00Z",
+      "net": "2026-12-06T15:54:00Z",
       "dayPrecision": true
     },
     {
@@ -52,7 +43,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-10T13:50:00Z",
+      "net": "2026-12-10T14:01:00Z",
       "dayPrecision": true
     },
     {
@@ -106,6 +97,15 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
+      "net": "2026-12-31T00:00:00Z",
+      "dayPrecision": false
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "provider": "SpaceX",
+      "providerType": "Commercial",
+      "site": "SpaceX Starbase, TX, USA",
       "net": "2026-12-31T00:00:00Z",
       "dayPrecision": false
     },
