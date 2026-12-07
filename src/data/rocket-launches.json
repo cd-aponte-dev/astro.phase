@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T05:32:05.057Z",
+  "fetchedAt": "2026-12-07T18:00:42.404Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -20,15 +20,6 @@
       "dayPrecision": true
     },
     {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "providerType": "Government",
-      "site": "Wenchang Space Launch Site, People's Republic of China",
-      "net": "2026-12-10T07:00:00Z",
-      "dayPrecision": true
-    },
-    {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
       "provider": "SpaceX",
@@ -38,12 +29,30 @@
       "dayPrecision": true
     },
     {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "name": "Long March 4B | Unknown Payload",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "providerType": "Government",
+      "site": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "net": "2026-12-11T03:10:00Z",
+      "dayPrecision": true
+    },
+    {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
       "net": "2026-12-13T00:20:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "providerType": "Government",
+      "site": "Wenchang Space Launch Site, People's Republic of China",
+      "net": "2026-12-14T07:25:00Z",
       "dayPrecision": true
     },
     {
@@ -308,26 +317,8 @@
       "dayPrecision": false
     },
     {
-      "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
-      "name": "Zéphyr | Maiden Flight",
-      "provider": "Latitude",
-      "providerType": "Commercial",
-      "site": "Etlaq Spaceport",
-      "net": "2026-12-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Kennedy Space Center, FL, USA",
-      "net": "2027-01-06T00:00:00Z",
-      "dayPrecision": true
-    },
-    {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
-      "name": "H3-30 | IGS Optical Diversification 1",
+      "name": "H3-30 | IGS Optical Time Diversification 1",
       "provider": "Mitsubishi Heavy Industries",
       "providerType": "Commercial",
       "site": "Tanegashima Space Center, Japan",
@@ -394,6 +385,15 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
+      "net": "2027-01-31T00:00:00Z",
+      "dayPrecision": false
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Falcon Heavy | Griffin Mission One",
+      "provider": "SpaceX",
+      "providerType": "Commercial",
+      "site": "Kennedy Space Center, FL, USA",
       "net": "2027-01-31T00:00:00Z",
       "dayPrecision": false
     },
@@ -574,6 +574,15 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
+      "net": "2027-03-31T00:00:00Z",
+      "dayPrecision": false
+    },
+    {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "provider": "Mitsubishi Heavy Industries",
+      "providerType": "Commercial",
+      "site": "Tanegashima Space Center, Japan",
       "net": "2027-03-31T00:00:00Z",
       "dayPrecision": false
     },
