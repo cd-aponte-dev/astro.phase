@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T08:51:38.245Z",
+  "fetchedAt": "2026-12-10T02:02:21.792Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-      "name": "Long March 4B | Unknown Payload",
+      "name": "Long March 4B | Yaogan 56-22 to 27",
       "provider": "China Aerospace Science and Technology Corporation",
       "providerType": "Government",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "net": "2026-12-09T23:25:00Z",
+      "net": "2026-12-09T23:27:00Z",
       "dayPrecision": true
     },
     {
@@ -34,7 +34,7 @@
       "provider": "Rocket Lab",
       "providerType": "Commercial",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "net": "2026-12-11T06:00:00Z",
+      "net": "2026-12-11T13:15:00Z",
       "dayPrecision": true
     },
     {
@@ -56,12 +56,30 @@
       "dayPrecision": true
     },
     {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Blizzard",
+      "provider": "Rocket Lab",
+      "providerType": "Commercial",
+      "site": "Wallops Flight Facility, Virginia, USA",
+      "net": "2026-12-14T17:30:00Z",
+      "dayPrecision": true
+    },
+    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
       "net": "2026-12-16T02:35:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Smart Dragon 3 | Unknown Payload",
+      "provider": "China Rocket Co. Ltd.",
+      "providerType": "Commercial",
+      "site": "Haiyang Oriental Spaceport",
+      "net": "2026-12-17T02:00:00Z",
       "dayPrecision": true
     },
     {
@@ -83,6 +101,24 @@
       "dayPrecision": true
     },
     {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "provider": "SpaceX",
+      "providerType": "Commercial",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "net": "2026-12-19T08:53:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "name": "Long March 8A | SatNet LEO Group TBD?",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "providerType": "Government",
+      "site": "Wenchang Space Launch Site, People's Republic of China",
+      "net": "2026-12-20T23:00:00Z",
+      "dayPrecision": true
+    },
+    {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "provider": "SpaceX",
@@ -92,13 +128,13 @@
       "dayPrecision": true
     },
     {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "provider": "SpaceX",
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "provider": "Avio S.p.A",
       "providerType": "Commercial",
-      "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2026-12-31T00:00:00Z",
-      "dayPrecision": false
+      "site": "Guiana Space Centre, French Guiana",
+      "net": "2026-12-23T00:00:00Z",
+      "dayPrecision": true
     },
     {
       "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -124,15 +160,6 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "SpaceX Starbase, TX, USA",
-      "net": "2026-12-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "provider": "Avio S.p.A",
-      "providerType": "Commercial",
-      "site": "Guiana Space Centre, French Guiana",
       "net": "2026-12-31T00:00:00Z",
       "dayPrecision": false
     },
@@ -232,15 +259,6 @@
       "provider": "Orienspace Technology",
       "providerType": "Commercial",
       "site": "Haiyang Oriental Spaceport",
-      "net": "2026-12-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "name": "HASTE | Leidos-3",
-      "provider": "Rocket Lab",
-      "providerType": "Commercial",
-      "site": "Wallops Flight Facility, Virginia, USA",
       "net": "2026-12-31T00:00:00Z",
       "dayPrecision": false
     },
