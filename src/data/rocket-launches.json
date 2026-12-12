@@ -1,22 +1,13 @@
 {
-  "fetchedAt": "2026-12-11T13:01:04.688Z",
+  "fetchedAt": "2026-12-12T09:00:48.651Z",
   "launches": [
-    {
-      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-      "name": "Long March 4B | Gaofen 7-02",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "providerType": "Government",
-      "site": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "net": "2026-12-11T03:11:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
       "name": "Angara 1.2 | Kosmos (Unknown Payload)",
       "provider": "Russian Space Forces",
       "providerType": "Government",
       "site": "Plesetsk Cosmodrome, Russian Federation",
-      "net": "2026-12-11T06:00:00Z",
+      "net": "2026-12-11T13:30:00Z",
       "dayPrecision": true
     },
     {
@@ -34,7 +25,7 @@
       "provider": "Rocket Lab",
       "providerType": "Commercial",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "net": "2026-12-12T12:45:00Z",
+      "net": "2026-12-13T12:15:00Z",
       "dayPrecision": true
     },
     {
@@ -75,7 +66,7 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "name": "Falcon 9 Block 5 | USSF-491",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
@@ -142,15 +133,6 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2026-12-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "name": "Falcon 9 Block 5 | NROL-195",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
       "net": "2026-12-31T00:00:00Z",
       "dayPrecision": false
     },
@@ -434,6 +416,15 @@
       "dayPrecision": false
     },
     {
+      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+      "provider": "SpaceX",
+      "providerType": "Commercial",
+      "site": "Kennedy Space Center, FL, USA",
+      "net": "2027-01-31T00:00:00Z",
+      "dayPrecision": false
+    },
+    {
       "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
       "name": "Astra Rocket 4 | Maiden Flight",
       "provider": "Astra Space",
@@ -673,15 +664,6 @@
       "provider": "Isar Aerospace",
       "providerType": "Private",
       "site": "Andøya Spaceport",
-      "net": "2027-03-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Kennedy Space Center, FL, USA",
       "net": "2027-03-31T00:00:00Z",
       "dayPrecision": false
     }
