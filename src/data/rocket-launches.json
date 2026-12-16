@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T05:26:43.992Z",
+  "fetchedAt": "2026-12-16T16:32:20.149Z",
   "launches": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -25,7 +25,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-17T02:21:00Z",
+      "net": "2026-12-17T02:25:37Z",
       "dayPrecision": true
     },
     {
