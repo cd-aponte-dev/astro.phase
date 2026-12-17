@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T23:40:27.480Z",
+  "fetchedAt": "2026-12-17T04:05:08.485Z",
   "launches": [
-    {
-      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "name": "Kinetica 1 | 2 satellites",
-      "provider": "CAS Space",
-      "providerType": "Commercial",
-      "site": "Haiyang Oriental Spaceport",
-      "net": "2026-12-16T03:21:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
       "name": "HASTE | Blizzard",
@@ -25,7 +16,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-17T04:16:56Z",
+      "net": "2026-12-17T06:19:16Z",
       "dayPrecision": true
     },
     {
