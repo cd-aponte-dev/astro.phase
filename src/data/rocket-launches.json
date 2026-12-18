@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T17:12:06.136Z",
+  "fetchedAt": "2026-12-18T21:28:28.666Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
-      "name": "Long March 6A | Unknown Payload",
+      "name": "Long March 6A | Yaogan 50-05",
       "provider": "China Aerospace Science and Technology Corporation",
       "providerType": "Government",
       "site": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "net": "2026-12-18T17:10:00Z",
+      "net": "2026-12-18T17:12:00Z",
       "dayPrecision": true
     },
     {
@@ -65,21 +65,21 @@
       "dayPrecision": true
     },
     {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-22T20:16:00Z",
-      "dayPrecision": true
-    },
-    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "provider": "Avio S.p.A",
       "providerType": "Commercial",
       "site": "Guiana Space Centre, French Guiana",
       "net": "2026-12-23T09:44:25Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "provider": "SpaceX",
+      "providerType": "Commercial",
+      "site": "Vandenberg SFB, CA, USA",
+      "net": "2026-12-23T20:02:00Z",
       "dayPrecision": true
     },
     {
