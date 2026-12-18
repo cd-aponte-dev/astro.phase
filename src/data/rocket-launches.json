@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T21:39:52.750Z",
+  "fetchedAt": "2026-12-18T03:27:30.024Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -11,21 +11,21 @@
       "dayPrecision": true
     },
     {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "provider": "Arianespace",
-      "providerType": "Commercial",
-      "site": "Guiana Space Centre, French Guiana",
-      "net": "2026-12-18T00:36:00Z",
-      "dayPrecision": true
-    },
-    {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
       "name": "Long March 6A | Unknown Payload",
       "provider": "China Aerospace Science and Technology Corporation",
       "providerType": "Government",
       "site": "Taiyuan Satellite Launch Center, People's Republic of China",
       "net": "2026-12-18T17:10:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "provider": "Arianespace",
+      "providerType": "Commercial",
+      "site": "Guiana Space Centre, French Guiana",
+      "net": "2026-12-19T00:37:05Z",
       "dayPrecision": true
     },
     {
@@ -43,7 +43,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-19T16:35:00Z",
+      "net": "2026-12-20T20:45:00Z",
       "dayPrecision": true
     },
     {
@@ -65,21 +65,21 @@
       "dayPrecision": true
     },
     {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOXSAT 1",
-      "provider": "Rocket Lab",
-      "providerType": "Commercial",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "net": "2026-12-21T01:45:00Z",
-      "dayPrecision": true
-    },
-    {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "name": "Kuaizhou 11 | Unknown Payload",
       "provider": "ExPace",
       "providerType": "Commercial",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
       "net": "2026-12-21T18:35:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
+      "provider": "Rocket Lab",
+      "providerType": "Commercial",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "net": "2026-12-22T01:45:00Z",
       "dayPrecision": true
     },
     {
