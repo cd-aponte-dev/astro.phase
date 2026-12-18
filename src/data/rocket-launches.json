@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T03:27:30.024Z",
+  "fetchedAt": "2026-12-18T11:49:59.482Z",
   "launches": [
-    {
-      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-17T06:19:16Z",
-      "dayPrecision": true
-    },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
       "name": "Long March 6A | Unknown Payload",
@@ -116,6 +107,15 @@
       "providerType": "Government",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
       "net": "2026-12-26T10:00:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "name": "Smart Dragon 3 | Unknown Payload",
+      "provider": "China Rocket Co. Ltd.",
+      "providerType": "Commercial",
+      "site": "Haiyang Oriental Spaceport",
+      "net": "2026-12-27T00:00:00Z",
       "dayPrecision": true
     },
     {
