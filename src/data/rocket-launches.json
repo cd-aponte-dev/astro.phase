@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:28:28.666Z",
+  "fetchedAt": "2026-12-19T03:21:52.162Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -17,6 +17,15 @@
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
       "net": "2026-12-19T08:53:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "provider": "Arianespace",
+      "providerType": "Commercial",
+      "site": "Guiana Space Centre, French Guiana",
+      "net": "2026-12-20T00:36:00Z",
       "dayPrecision": true
     },
     {
@@ -53,15 +62,6 @@
       "providerType": "Commercial",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
       "net": "2026-12-21T18:35:00Z",
-      "dayPrecision": true
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOXSAT 1",
-      "provider": "Rocket Lab",
-      "providerType": "Commercial",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "net": "2026-12-22T01:45:00Z",
       "dayPrecision": true
     },
     {
@@ -111,7 +111,7 @@
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+      "name": "Falcon 9 Block 5 | USSF-494",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
@@ -128,11 +128,11 @@
       "dayPrecision": true
     },
     {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "provider": "Arianespace",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
+      "provider": "Rocket Lab",
       "providerType": "Commercial",
-      "site": "Guiana Space Centre, French Guiana",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "net": "2026-12-31T00:00:00Z",
       "dayPrecision": false
     },
