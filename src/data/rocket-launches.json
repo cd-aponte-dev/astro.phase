@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T03:21:52.162Z",
+  "fetchedAt": "2026-12-19T11:18:07.297Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -16,7 +16,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2026-12-19T08:53:00Z",
+      "net": "2026-12-19T11:18:00Z",
       "dayPrecision": true
     },
     {
@@ -97,7 +97,7 @@
       "provider": "China Aerospace Science and Technology Corporation",
       "providerType": "Government",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "net": "2026-12-26T10:00:00Z",
+      "net": "2026-12-26T11:40:00Z",
       "dayPrecision": true
     },
     {
