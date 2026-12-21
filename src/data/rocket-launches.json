@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T13:55:17.496Z",
+  "fetchedAt": "2026-12-21T23:56:46.206Z",
   "launches": [
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -12,11 +12,11 @@
     },
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-      "name": "Kuaizhou 11 | Unknown Payload",
+      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
       "provider": "ExPace",
       "providerType": "Commercial",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "net": "2026-12-21T18:35:00Z",
+      "net": "2026-12-21T18:37:00Z",
       "dayPrecision": true
     },
     {
@@ -25,7 +25,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "SpaceX Starbase, TX, USA",
-      "net": "2026-12-21T21:01:35Z",
+      "net": "2026-12-21T21:13:56Z",
       "dayPrecision": true
     },
     {
@@ -34,7 +34,7 @@
       "provider": "Arianespace",
       "providerType": "Commercial",
       "site": "Guiana Space Centre, French Guiana",
-      "net": "2026-12-22T00:36:00Z",
+      "net": "2026-12-23T00:36:00Z",
       "dayPrecision": true
     },
     {
@@ -44,15 +44,6 @@
       "providerType": "Commercial",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "net": "2026-12-23T01:45:00Z",
-      "dayPrecision": true
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "provider": "Avio S.p.A",
-      "providerType": "Commercial",
-      "site": "Guiana Space Centre, French Guiana",
-      "net": "2026-12-23T09:44:25Z",
       "dayPrecision": true
     },
     {
@@ -71,6 +62,15 @@
       "providerType": "Government",
       "site": "Xichang Satellite Launch Center, People's Republic of China",
       "net": "2026-12-24T14:25:00Z",
+      "dayPrecision": true
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "provider": "Avio S.p.A",
+      "providerType": "Commercial",
+      "site": "Guiana Space Centre, French Guiana",
+      "net": "2026-12-26T09:44:25Z",
       "dayPrecision": true
     },
     {
@@ -317,6 +317,15 @@
       "dayPrecision": false
     },
     {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "provider": "Mitsubishi Heavy Industries",
+      "providerType": "Commercial",
+      "site": "Tanegashima Space Center, Japan",
+      "net": "2027-02-28T00:00:00Z",
+      "dayPrecision": false
+    },
+    {
       "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
       "name": "New Glenn | Raven-1",
       "provider": "Blue Origin",
@@ -439,15 +448,6 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2027-03-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-      "name": "H3-22 | JSDF SDA satellite",
-      "provider": "Mitsubishi Heavy Industries",
-      "providerType": "Commercial",
-      "site": "Tanegashima Space Center, Japan",
       "net": "2027-03-31T00:00:00Z",
       "dayPrecision": false
     },
