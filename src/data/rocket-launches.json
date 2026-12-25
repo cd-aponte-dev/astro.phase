@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-25T12:53:38.763Z",
+  "fetchedAt": "2026-12-25T22:20:53.503Z",
   "launches": [
-    {
-      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-      "name": "Long March 2C | Yaogan 51-01 to 03",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "providerType": "Government",
-      "site": "Xichang Satellite Launch Center, People's Republic of China",
-      "net": "2026-12-24T14:27:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Unknown Payload",
@@ -25,7 +16,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-26T19:18:00Z",
+      "net": "2026-12-26T20:00:00Z",
       "dayPrecision": true
     },
     {
