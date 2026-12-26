@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-26T12:12:22.906Z",
+  "fetchedAt": "2026-12-26T21:15:23.519Z",
   "launches": [
     {
       "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
       "provider": "Russian Space Forces",
       "providerType": "Government",
       "site": "Plesetsk Cosmodrome, Russian Federation",
-      "net": "2026-12-26T05:30:00Z",
+      "net": "2026-12-26T03:30:00Z",
       "dayPrecision": true
     },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "name": "Long March 4B | Unknown Payload",
+      "name": "Long March 4B | Yaogan 56-04 to 09",
       "provider": "China Aerospace Science and Technology Corporation",
       "providerType": "Government",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -25,7 +25,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-26T20:00:00Z",
+      "net": "2026-12-26T22:13:09Z",
       "dayPrecision": true
     },
     {
@@ -146,35 +146,8 @@
       "dayPrecision": false
     },
     {
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-      "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2027-01-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
       "name": "Falcon 9 Block 5 | NROL-195",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
-      "net": "2027-01-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2027-01-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
@@ -245,15 +218,6 @@
       "dayPrecision": false
     },
     {
-      "id": "3624047e-9891-420b-820f-7db4a7570383",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
-      "net": "2027-02-28T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
       "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
       "name": "Falcon 9 Block 5 | SICRAL 3A",
       "provider": "SpaceX",
@@ -304,15 +268,6 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2027-03-31T00:00:00Z",
-      "dayPrecision": false
-    },
-    {
-      "id": "cedcc397-f2c2-439f-9bed-b983669fc205",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer H",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
       "net": "2027-03-31T00:00:00Z",
       "dayPrecision": false
     },
