@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T03:42:57.378Z",
+  "fetchedAt": "2026-12-27T12:26:06.963Z",
   "launches": [
-    {
-      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "name": "Long March 4B | Yaogan 56-04 to 09",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "providerType": "Government",
-      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "net": "2026-12-26T11:40:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -34,7 +25,7 @@
       "provider": "Rocket Lab",
       "providerType": "Commercial",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "net": "2026-12-27T12:15:00Z",
+      "net": "2026-12-27T12:45:00Z",
       "dayPrecision": true
     },
     {
