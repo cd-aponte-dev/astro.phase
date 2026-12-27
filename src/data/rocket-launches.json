@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:26:06.963Z",
+  "fetchedAt": "2026-12-27T21:44:52.320Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -21,11 +21,11 @@
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
+      "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
       "provider": "Rocket Lab",
       "providerType": "Commercial",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "net": "2026-12-27T12:45:00Z",
+      "net": "2026-12-27T13:56:00Z",
       "dayPrecision": true
     },
     {
