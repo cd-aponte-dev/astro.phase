@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T21:15:23.519Z",
+  "fetchedAt": "2026-12-27T03:42:57.378Z",
   "launches": [
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-      "provider": "Russian Space Forces",
-      "providerType": "Government",
-      "site": "Plesetsk Cosmodrome, Russian Federation",
-      "net": "2026-12-26T03:30:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Yaogan 56-04 to 09",
@@ -25,16 +16,16 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-26T22:13:09Z",
+      "net": "2026-12-26T22:28:02Z",
       "dayPrecision": true
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07",
       "provider": "China Rocket Co. Ltd.",
       "providerType": "Commercial",
       "site": "Haiyang Oriental Spaceport",
-      "net": "2026-12-27T00:50:00Z",
+      "net": "2026-12-27T00:51:00Z",
       "dayPrecision": true
     },
     {
