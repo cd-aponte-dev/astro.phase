@@ -1,24 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T21:44:52.320Z",
+  "fetchedAt": "2026-12-28T04:05:36.665Z",
   "launches": [
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "provider": "SpaceX",
-      "providerType": "Commercial",
-      "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-26T22:28:02Z",
-      "dayPrecision": true
-    },
-    {
-      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Geely Constellation Group 07",
-      "provider": "China Rocket Co. Ltd.",
-      "providerType": "Commercial",
-      "site": "Haiyang Oriental Spaceport",
-      "net": "2026-12-27T00:51:00Z",
-      "dayPrecision": true
-    },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
       "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
