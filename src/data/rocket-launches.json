@@ -1,22 +1,13 @@
 {
-  "fetchedAt": "2026-12-29T01:23:48.181Z",
+  "fetchedAt": "2026-12-29T14:20:22.491Z",
   "launches": [
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "provider": "Avio S.p.A",
-      "providerType": "Commercial",
-      "site": "Guiana Space Centre, French Guiana",
-      "net": "2026-12-28T09:44:25Z",
-      "dayPrecision": true
-    },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "name": "Falcon 9 Block 5 | USSF-494",
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Vandenberg SFB, CA, USA",
-      "net": "2026-12-30T01:20:00Z",
+      "net": "2026-12-30T01:28:11Z",
       "dayPrecision": true
     },
     {
