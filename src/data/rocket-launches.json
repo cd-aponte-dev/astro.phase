@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T13:43:59.178Z",
+  "fetchedAt": "2026-12-31T22:59:49.233Z",
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -7,7 +7,7 @@
       "provider": "SpaceX",
       "providerType": "Commercial",
       "site": "Cape Canaveral SFS, FL, USA",
-      "net": "2027-01-07T23:49:00Z",
+      "net": "2027-01-07T23:59:00Z",
       "dayPrecision": true
     },
     {
